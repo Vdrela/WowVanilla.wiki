@@ -1,5 +1,3 @@
-# WOW Vanilla Lessons Learned
-
 ## Gear
 
 
